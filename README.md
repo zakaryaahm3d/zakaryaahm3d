@@ -1,57 +1,58 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Zakarya</h1>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Zakarya Ahmad, Data Science undergraduate at GIKI"></p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=zakaryaahm3d"><img src="https://www.gitskins.com/api/section/stats?username=zakaryaahm3d&theme=github-dark&mode=dark" alt="zakaryaahm3d's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=zakaryaahm3d&theme=nightowl&hide_border=true&cache_seconds=86400" alt="zakaryaahm3d's GitHub Streak" width="49%" />
-</p>
+<h1 align="center">hi im zakarya</h1>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=zakaryaahm3d&theme=github-dark&mode=dark" alt="Top Languages" />
+  <a href="https://www.linkedin.com/in/zakarya-ahmad"><img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/zakaryaahm3d/Personal-Portfolio"><img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://github.com/zakaryaahm3d?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1A1A1A?style=for-the-badge" alt="Repositories"></a>
 </p>
+
+<img src="assets/h-about.svg" width="100%" alt="About">
+
+I am a third-year Data Science student at GIKI. I enjoy building things that make data useful, from research pipelines to web apps.
+
+Away from the keyboard I paint, cook and bake, preferably with plenty of vanilla. I am open to collaborations and interesting projects (and ice cream).
+
+<img src="assets/h-stack.svg" width="100%" alt="Toolkit">
+
+<p align="center"><img src="https://skillicons.dev/icons?i=py,cpp,js,postgres,fastapi,flask,supabase,react,nextjs,tailwind,vite,sklearn,docker,git,github&perline=8" alt="Python, C++, JavaScript, PostgreSQL, FastAPI, Flask, Supabase, React, Next.js, Tailwind, Vite, scikit-learn, Docker, Git, GitHub"></p>
+
+<img src="assets/h-work.svg" width="100%" alt="Selected work">
+
+| Project | What it does |
+| --- | --- |
+| <a href="https://github.com/zakaryaahm3d/Validity-Aware-kg-rag"><img src="assets/links/validity-aware-kg-rag.svg" alt="Validity-Aware KG-RAG" height="20" align="top"></a> | Biomedical literature assistant that checks whether claims are still valid and abstains when evidence is stale. *In progress.* |
+| <a href="https://github.com/zakaryaahm3d/Scientific-pdf-pipeline-1st-"><img src="assets/links/catalystminer.svg" alt="CatalystMiner" height="20" align="top"></a> | Local pipeline that parses, deduplicates and extracts structured content from scientific PDFs. |
+| <a href="https://github.com/zakaryaahm3d/Christmas-Tree-Packing---Ai-lab-project"><img src="assets/links/christmas-tree-packing.svg" alt="Christmas Tree Packing" height="20" align="top"></a> | Optimization with simulated annealing, improving the score 60.45% over the starter baseline. |
+| <a href="https://github.com/zakaryaahm3d/Skill-Issue"><img src="assets/links/skill-issue.svg" alt="Skill Issue" height="20" align="top"></a> | Arcade-style study platform with quizzes, multiplayer rounds and leaderboards. |
+
+<details>
+<summary>More projects</summary>
+<br>
+
+- <a href="https://github.com/zakaryaahm3d/LLM-Dataset-Generator-2nd-"><img src="assets/links/llm-extract.svg" alt="LLM extract" height="20" align="top"></a>: structured datasets from parsed papers
+- <a href="https://github.com/zakaryaahm3d/memorymate"><img src="assets/links/memorymate.svg" alt="MemoryMate" height="20" align="top"></a>: care companion for families dealing with memory loss
+- <a href="https://github.com/zakaryaahm3d/PakRastah"><img src="assets/links/pakrastah.svg" alt="PakRastah" height="20" align="top"></a>: waste compliance portal on PostgreSQL and Flask
+- <a href="https://github.com/zakaryaahm3d/Magic-Weather-Bento"><img src="assets/links/magic-weather-bento.svg" alt="Magic Weather Bento" height="20" align="top"></a>: weather dashboard with a C++ backend
+- <a href="https://github.com/zakaryaahm3d/Mess-Feedback-Satisfaction-Analysis-with-Bayesian-Network-Modeling"><img src="assets/links/mess-feedback-analysis.svg" alt="Mess feedback analysis" height="20" align="top"></a>: Bayesian networks on cafeteria feedback
+
+</details>
+
+<img src="assets/h-activity.svg" width="100%" alt="Activity">
+
+<p align="center"><img src="assets/commit-cat.svg" width="100%" alt="Contribution graph with a small pixel cat walking across it"></p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=zakaryaahm3d&theme=github-dark&mode=dark" alt="Zakarya's GitHub Trophies" />
+  <img src="assets/cards/streaks-dark.svg" width="32%" alt="Contribution streaks">
+  <img src="assets/cards/weekly-dark.svg" width="32%" alt="Weekly rhythm">
+  <img src="assets/cards/languages-dark.svg" width="32%" alt="Most used languages">
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=zakaryaahm3d&theme=github-dark&mode=dark" alt="zakaryaahm3d's Activity Graph" />
-</p>
 
-## 🛠️ Languages & Tools
+<img src="assets/h-contact.svg" width="100%" alt="Contact">
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+Send a connection: <a href="https://www.linkedin.com/in/zakarya-ahmad"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="20" align="top"></a><br>
+Send a follow: <a href="https://www.instagram.com/zakaryaahmadd"><img src="assets/links/instagram.svg" alt="Instagram" height="20" align="top"></a><br>
+Visit my portfolio: <a href="https://github.com/zakaryaahm3d/Personal-Portfolio"><img src="assets/links/portfolio.svg" alt="Portfolio" height="20" align="top"></a>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=zakaryaahm3d&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=zakaryaahm3d&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=zakaryaahm3d&theme=github-dark&mode=dark" />
-</picture>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Zakarya · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=zakaryaahm3d">GitSkins</a></sub></p>
+<p align="center"><sub>Cat sprite: oneko.js (MIT). Spider and web icons: game-icons.net (CC BY 3.0).</sub></p>

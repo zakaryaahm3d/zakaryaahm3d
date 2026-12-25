@@ -1,0 +1,32 @@
+name: update profile graphics
+on:
+  schedule:
+    - cron: "17 1 * * *"   # every day, 06:17 in Pakistan
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "cool-readme.yml", ".github/workflows/commit-cat.yml"]
+permissions:
+  contents: write
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    env:
+      CARDS_TOKEN: ${{ secrets.CARDS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/commit_cat.py
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # stat cards: skipped until you add the CARDS_TOKEN secret. Pinned to v1.9.1.
+      - if: env.CARDS_TOKEN != ''
+        uses: pedrocatalao/github-cool-readme@86b639a590c2e54f828804779b2e5a353c85751f
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          output: assets/cards
+      - run: |
+          git config user.name "commit-cat"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "update profile graphics" && git push; }

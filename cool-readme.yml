@@ -1,0 +1,10 @@
+# settings for the stat cards (github.com/pedrocatalao/github-cool-readme)
+user: zakaryaahm3d
+show: [streaks, weekly, languages]
+count:
+  private: false
+  orgs: false
+look:
+  style: classic
+  color: amber
+  background: 1A1A1A
