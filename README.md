@@ -53,6 +53,6 @@ Away from the keyboard I paint, cook and bake, preferably with plenty of vanilla
 
 Send a connection: <a href="https://www.linkedin.com/in/zakarya-ahmad"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="20" align="top"></a><br>
 Send a follow: <a href="https://www.instagram.com/zakaryaahmadd"><img src="assets/links/instagram.svg" alt="Instagram" height="20" align="top"></a><br>
-Visit my portfolio: <a href="https://github.com/zakaryaahm3d/Personal-Portfolio"><img src="assets/links/portfolio.svg" alt="Portfolio" height="20" align="top"></a>
+Visit my portfolio: <a href="[https://github.com/zakaryaahm3d/Personal-Portfolio](https://personal-portfolio-rosy-nine-91.vercel.app/)"><img src="assets/links/portfolio.svg" alt="Portfolio" height="20" align="top"></a>
 
 <p align="center"><sub>Cat sprite: oneko.js (MIT). Spider and web icons: game-icons.net (CC BY 3.0).</sub></p>
